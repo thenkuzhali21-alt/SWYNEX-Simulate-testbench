@@ -5,7 +5,7 @@
 This task focuses on implementing a digital controller logic specification by simulating testbench cases and compare outputs as part of the VLSI Design Internship.
 
 ## Objective
-To translate the logic specification developed in Task 1 into a synthesizable Verilog module and verify its functionality through simulation.
+To translate the logic specification developed in Task 1 into a simulated testbench and verify its functionality through simulation.
 
 ## Logic Expression
 
